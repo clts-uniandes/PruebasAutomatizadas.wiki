@@ -36,5 +36,7 @@
 
 ### Playwright
 
-* 
+* Requiere configuración de de browser para que los errores de tamaño de pantalla no sean un bloqueante.
+* No graba video del flujo realizado.
+* Su integración con otros frameworks de pruebas como Jest pueden hacer lentas las ejecuciones.
 
