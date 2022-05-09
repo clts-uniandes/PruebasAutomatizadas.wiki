@@ -16,8 +16,8 @@
 
 * Su uso es bastante sencillo, en especial en términos de disparo y análisis de resultados de pruebas
 * La suite de herramientas incorporadas es tipo "best of breed" en que reusa varias librerias populares como Mocha para definir su set de instrucciones integrado, haciéndola bastante robusta y algo amigable con nuevos usuarios que conozcan ya las susodichas.
-* Los scripts de prueba generados son de tipo en cadena, fáciles de entener apenas se conocen las instrucciones fundamentales de Cypress, ej., cy.get o cy.as() y favorecen libertad de instrucciones tipos "this" de Javascript permitiendo ignorar acciones
-* Aun en modo visual, su ejecución de pruebas es bastante rápido
+* Los scripts de prueba generados son de tipo en cadena, fáciles de entener apenas se conocen las instrucciones fundamentales de Cypress, ej., cy.get o cy.as() y favorecen autonomía de instrucciones tipos "this" de Javascript que no interactuan bien con el contexto de funciones arrow y similares.
+* Aun en modo visual, su ejecución de pruebas es bastante rápido.
 * Resalta y diferencia con claridad errores de scripts ejecutados o a ejecutar, y diferencia errores de la aplicación bajo prueba.
 * Ofrece overrides como {force.true} para interactuar con elementos que en teoría un usuario web no estaría en capacidad de interactuar en un caso de uso real (ej. elementos no clickeables por visibilidad).
 
