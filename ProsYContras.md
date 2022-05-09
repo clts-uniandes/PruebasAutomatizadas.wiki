@@ -8,7 +8,13 @@
 
 ### Cypress
 
-* 
+* Su uso es bastante sencillo, en especial en términos de disparo y análisis de resultados de pruebas
+* La suite de herramientas incorporadas es tipo "best of breed" en que reusa varias librerias populares como Mocha para definir su set de instrucciones integrado, haciendola bastante robusta y algo amigable con nuevos usuarios que conozcan ya las susodichas.
+* Los scripts de prueba generados son de tipo en cadena, fáciles de entener apenas se conocen las instrucciones fundamentales de Cypress, ej., cy.get o cy.as() y favorecen libertad de instrucciones tipos "this" de Javascript permitiendo ignorar acciones
+* Aun en modo visual, su ejecución de pruebas es bastante rápido
+* Resalta y diferencia con claridad errores de scripts ejecutados o a ejecutar, y diferencia errores de la aplicación bajo pruebas.
+* Ofrece overrides como {force.true} para interactuar con elementos que en teoría un usuerio web no estaría en capacidad de interactuar en un caso de uso real (ej. elementos no clickeables por visibilidad).
+
 
 ### Playwright
 
@@ -22,7 +28,11 @@
 
 ### Cypress
 
-* 
+* Su instalación puede ser algo confusa, en especial para personas acostumbradas a instaladores
+* Su instalación e inicialización de primera vez puede tomar un tiempo notable según la máquina donde se instala
+* Sus funcionalidades pueden no ser tan intuitivas sin haber leído guías tipo Getting Started
+* Aunque soporta Javascript/Typescript, su sintaxis favorece instrucciones exclusivas de las librerías integradas en Cypress, asi que compatibilidad completa con código preexistente de testing de otras herramientas que también usan como base dichos lenguajes no se garantiza del todo sin requerir modificaciones al código.
+* Puede ser confuso y tiene cierta curva de aprendizaje para el buen uso de las funciones incorporadas en Cypress sobre Javascript/Typescript puro.
 
 ### Playwright
 
