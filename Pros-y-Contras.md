@@ -18,7 +18,11 @@
 
 ### Playwright
 
-* 
+* Fácil instalación, ya que solo requiere de declarar las dependencia e instalarlas mediante línea de comando.
+* Posee herramienta de debug, que te permite tener en tiempo real el paso a paso del script y analizar los valores del estado.
+* Integración nativa con javascript, lo que permite utilizar javascript vanilla o typescript en caso se requiera utilizar programación orientada a objetos.
+* Permite ejecución de pruebas en modo headless browser.
+* Ejecución nativa rápida.
 
 ## Puntos en contra
 
