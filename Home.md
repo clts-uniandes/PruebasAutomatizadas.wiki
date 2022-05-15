@@ -6,4 +6,4 @@
 
 ## Semana 5
 
-### [Pros Y contras de herramientas de regresión visualt](Pros-y-Contras-VRT)
+### [Pros Y contras de herramientas de regresión visual](Pros-y-Contras-VRT)
