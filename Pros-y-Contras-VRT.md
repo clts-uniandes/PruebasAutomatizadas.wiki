@@ -2,23 +2,23 @@
 
 ## Puntos a favor
 
-### Ressemble
+### Resemble.js
 
 * 
 
 
-### Backstop
+### BackstopJS
 
 * 
 
 
 ## Puntos en contra
 
-### Ressemble
+### Resemble.js
 
 * 
 
 
-### Backstop
+### BackstopJS
 
 * 
