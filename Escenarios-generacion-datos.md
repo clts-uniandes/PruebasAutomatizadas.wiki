@@ -1,8 +1,8 @@
 # Estrategia de redacción de escenarios con técnicas de generación de datos
 
-Combinando 2 herramientas (Playwright y Kraken), probando formularios eje diferentes en cada escenario e2e (página, post, tags, perfil), usando las 3 técnicas (no cuentan, solo se usaron para fines didácticos) y definiendo miriada de oráculo (según script) se definieron más de 120 escenarios de testing con estrategia de datos, sea pool (A)-priori, pool (P)seudo-random, full (R)andom data scenario.
-
 ## Descripcion general
+
+Combinando 2 herramientas (Playwright y Kraken), probando formularios eje diferentes en cada escenario e2e (página, post, tags, perfil), usando las 3 técnicas (no cuentan, solo se usaron para fines didácticos) y definiendo miriada de oráculo (según script) se definieron más de 120 escenarios de testing con estrategia de datos, sea pool (A)-priori, pool (P)seudo-random, full (R)andom data scenario.
 
 ### **Playwright**
 
