@@ -89,6 +89,9 @@ Se usa la leyenda para labelling de los tests de la siguiente forma:
 
 `PDabcxy - Descripcion de escenario`
 
+![image](https://user-images.githubusercontent.com/98668775/169742226-29556760-cb1e-4be6-8468-3a47697736fb.png)
+
+
 Donde `a` es
 A: A-priori (pool)
 P: Pseudo aleatorio pool dinámico
